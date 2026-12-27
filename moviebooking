@@ -1,0 +1,18 @@
+moviebooking/
+│
+├── pom.xml
+│
+└── src/
+    └── main/
+        ├── java/
+        │   └── com/
+        │       └── moviebooking/
+        │           ├── Movie.java
+        │           └── MovieServlet.java
+        │
+        └── webapp/
+            ├── index.jsp
+            ├── style.css
+            │
+            └── WEB-INF/
+                └── web.xml
